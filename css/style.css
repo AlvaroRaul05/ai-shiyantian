@@ -89,3 +89,4 @@ main{padding:22px 16px 40px}footer{padding:18px 16px 84px}#toast{bottom:76px;wid
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 @media print{.top,footer,.sheet,.row,.tools,aside{display:none!important}}
 @media(max-width:620px){.bench [data-arc] svg .b{font-size:24px}.bench .chart text,.bench [data-h] svg text{font-size:16px}}
+.fix{border:1px solid var(--rape);border-left-width:4px;background:#fff;padding:10px 16px;margin:14px 0;font-size:16px}.fix p{margin:2px 0 0}
